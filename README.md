@@ -136,3 +136,21 @@ Among the evaluated models, Tuned Gradient Boosting achieved the highest ROC-AUC
 The results highlight the predictive contribution of demographic and climate-related features while also revealing limitations in class-specific performance and generalizability.
 
 Further work could explore additional validated data, improved target definitions, threshold optimization, and independent model validation.
+
+
+## Interpreting the Model Performance
+
+The evaluation results reveal different strengths across the models, depending on the performance metric considered.
+
+- **Tuned Gradient Boosting** achieved the highest ROC-AUC (0.7878) and the lowest Log Loss (0.5236), indicating the strongest overall class discrimination and probability prediction performance among the evaluated models.
+- **Logistic Regression** achieved the highest recall (0.8902), making it particularly effective at identifying climate-sensitive records. This may be important in applications where missing potentially climate-sensitive cases is a major concern.
+- **Balanced Gradient Boosting** recorded the highest precision (0.8051), indicating that a larger proportion of its positive predictions were correct.
+- **Baseline Gradient Boosting** achieved the highest accuracy (0.7413), although its performance was close to that of the tuned model.
+
+### Key Insight
+
+No single model performed best across all evaluation metrics. The results demonstrate the importance of selecting a model based on the intended application rather than accuracy alone.
+
+For this project, Tuned Gradient Boosting was selected because of its ROC-AUC and Log Loss performance. However, Logistic Regression may be worth considering where identifying as many climate-sensitive records as possible is the priority.
+
+These findings should be interpreted as predictive patterns within the available dataset and not as evidence that the identified demographic or climate variables directly cause health outcomes.
